@@ -84,6 +84,7 @@ While Catholics and conservatives welcome the gesture, left republicans like Man
 @vatican_2
 title: Sign a formal Concordat with the Holy See.
 subtitle: We will face a vote of no confidence if we sign the Concordat.
+view-if: modus_vivendi == 1
 choose-if: budget >= 1
 unavailable-subtitle: We need at least 1 budget.
 on-arrival: concordat = 1; budget -= 1; catholics_psoe += 10; polarization -= 15; coup_progress -= 2; prr_relation += 5; dlr_relation += 10; ar_relation -= 25; prss_relation -= 25; pce_relation -= 30; other_left_republicans_relation -= 15; other_right_republicans += 10; caballeristas_dissent += 10; besteiristas_dissent += 10; prietistas_dissent += 5; pro_republic += 20;
